@@ -1,0 +1,21 @@
+{
+  "server": {
+    "host": "oyna.chickennw.com",
+    "port": 25565,
+    "version": "1.20.1",
+    "authType": "offline"
+  },
+  "credentials": {
+    "sharedPassword": "@"
+  },
+  "behavior": {
+    "npc": { "x": -27.57, "y": 108, "z": -0.52 },
+    "afkWorlds": ["afkzone1", "afkzone2", "afkzone3", "afkzone4", "afkzone5"],
+    "mainWorld": "smp",
+    "cycle": {
+      "activeDurationMinutes": 120,
+      "afkDurationMinutes": 1320,
+      "rtpIntervalSeconds": 240
+    }
+  }
+}

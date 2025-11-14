@@ -1,0 +1,22 @@
+{
+  "name": "gtool-swarm",
+  "version": "1.0.0",
+  "description": "Distributed Mineflayer Swarm Controller",
+  "main": "controller.js",
+  "scripts": {
+    "start": "node controller.js"
+  },
+  "dependencies": {
+    "chalk": "^4.1.2",
+    "express": "^4.18.2",
+    "minecraft-data": "^3.53.0",
+    "mineflayer": "^4.20.0",
+    "mineflayer-pathfinder": "^2.4.5",
+    "socket.io": "^4.7.2",
+    "socks": "^2.8.7",
+    "vec3": "^0.1.8"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
